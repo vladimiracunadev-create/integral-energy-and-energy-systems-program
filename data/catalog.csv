@@ -1,0 +1,369 @@
+﻿id,stable_key,block_id,order,title,status,path,previous,next
+B01-C01,alfabetizacion-energetica-y-vida-cotidiana--que-es-energia-y-por-que-importa,B01,1,Qué es energía y por qué importa,preliminary,curriculum/B01/C01.md,,B01-C02
+B01-C02,alfabetizacion-energetica-y-vida-cotidiana--energia-en-el-cuerpo-hogar-y-transporte,B01,2,"Energía en el cuerpo, hogar y transporte",preliminary,curriculum/B01/C02.md,B01-C01,B01-C03
+B01-C03,alfabetizacion-energetica-y-vida-cotidiana--observacion-y-experiencias-seguras-para-ninas-y-ninos,B01,3,Observación y experiencias seguras para niñas y niños,preliminary,curriculum/B01/C03.md,B01-C02,B01-C04
+B01-C04,alfabetizacion-energetica-y-vida-cotidiana--formas-y-transformaciones-de-la-energia,B01,4,Formas y transformaciones de la energía,preliminary,curriculum/B01/C04.md,B01-C03,B01-C05
+B01-C05,alfabetizacion-energetica-y-vida-cotidiana--fuentes-portadores-y-usos-finales,B01,5,"Fuentes, portadores y usos finales",preliminary,curriculum/B01/C05.md,B01-C04,B01-C06
+B01-C06,alfabetizacion-energetica-y-vida-cotidiana--historia-de-los-sistemas-energeticos,B01,6,Historia de los sistemas energéticos,preliminary,curriculum/B01/C06.md,B01-C05,B01-C07
+B01-C07,alfabetizacion-energetica-y-vida-cotidiana--acceso-pobreza-energetica-y-bienestar,B01,7,"Acceso, pobreza energética y bienestar",preliminary,curriculum/B01/C07.md,B01-C06,B01-C08
+B01-C08,alfabetizacion-energetica-y-vida-cotidiana--matriz-energetica-y-electrica-distincion,B01,8,Matriz energética y eléctrica: distinción,preliminary,curriculum/B01/C08.md,B01-C07,B01-C09
+B01-C09,alfabetizacion-energetica-y-vida-cotidiana--recursos-y-territorios-energeticos-de-chile,B01,9,Recursos y territorios energéticos de Chile,preliminary,curriculum/B01/C09.md,B01-C08,B01-C10
+B01-C10,alfabetizacion-energetica-y-vida-cotidiana--pensamiento-sistemico-y-consumo-responsable,B01,10,Pensamiento sistémico y consumo responsable,preliminary,curriculum/B01/C10.md,B01-C09,B02-C01
+B02-C01,matematicas-y-medicion-para-ingenieria-energetica--unidades-potencia-y-energia,B02,1,"Unidades, potencia y energía",preliminary,curriculum/B02/C01.md,B01-C10,B02-C02
+B02-C02,matematicas-y-medicion-para-ingenieria-energetica--conversion-entre-sistemas-de-unidades,B02,2,Conversión entre sistemas de unidades,preliminary,curriculum/B02/C02.md,B02-C01,B02-C03
+B02-C03,matematicas-y-medicion-para-ingenieria-energetica--magnitudes-escalares-y-vectoriales,B02,3,Magnitudes escalares y vectoriales,preliminary,curriculum/B02/C03.md,B02-C02,B02-C04
+B02-C04,matematicas-y-medicion-para-ingenieria-energetica--funciones-y-series-temporales,B02,4,Funciones y series temporales,preliminary,curriculum/B02/C04.md,B02-C03,B02-C05
+B02-C05,matematicas-y-medicion-para-ingenieria-energetica--algebra-lineal-y-ecuaciones-de-sistemas,B02,5,Álgebra lineal y ecuaciones de sistemas,preliminary,curriculum/B02/C05.md,B02-C04,B02-C06
+B02-C06,matematicas-y-medicion-para-ingenieria-energetica--calculo-diferencial-e-integral,B02,6,Cálculo diferencial e integral,preliminary,curriculum/B02/C06.md,B02-C05,B02-C07
+B02-C07,matematicas-y-medicion-para-ingenieria-energetica--ecuaciones-diferenciales-y-dinamicas,B02,7,Ecuaciones diferenciales y dinámicas,preliminary,curriculum/B02/C07.md,B02-C06,B02-C08
+B02-C08,matematicas-y-medicion-para-ingenieria-energetica--probabilidad-y-estadistica,B02,8,Probabilidad y estadística,preliminary,curriculum/B02/C08.md,B02-C07,B02-C09
+B02-C09,matematicas-y-medicion-para-ingenieria-energetica--incertidumbre-calibracion-y-propagacion-de-errores,B02,9,"Incertidumbre, calibración y propagación de errores",preliminary,curriculum/B02/C09.md,B02-C08,B02-C10
+B02-C10,matematicas-y-medicion-para-ingenieria-energetica--optimizacion-y-analisis-de-sensibilidad,B02,10,Optimización y análisis de sensibilidad,preliminary,curriculum/B02/C10.md,B02-C09,B02-C11
+B02-C11,matematicas-y-medicion-para-ingenieria-energetica--metodos-numericos-y-estabilidad,B02,11,Métodos numéricos y estabilidad,preliminary,curriculum/B02/C11.md,B02-C10,B02-C12
+B02-C12,matematicas-y-medicion-para-ingenieria-energetica--representacion-de-datos-experimentales,B02,12,Representación de datos experimentales,preliminary,curriculum/B02/C12.md,B02-C11,B03-C01
+B03-C01,mecanica-termodinamica-y-transferencia-de-calor--trabajo-fuerza-y-energia-mecanica,B03,1,"Trabajo, fuerza y energía mecánica",preliminary,curriculum/B03/C01.md,B02-C12,B03-C02
+B03-C02,mecanica-termodinamica-y-transferencia-de-calor--conservacion-de-energia-y-balances,B03,2,Conservación de energía y balances,preliminary,curriculum/B03/C02.md,B03-C01,B03-C03
+B03-C03,mecanica-termodinamica-y-transferencia-de-calor--primera-ley-de-la-termodinamica,B03,3,Primera ley de la termodinámica,preliminary,curriculum/B03/C03.md,B03-C02,B03-C04
+B03-C04,mecanica-termodinamica-y-transferencia-de-calor--segunda-ley-y-entropia,B03,4,Segunda ley y entropía,preliminary,curriculum/B03/C04.md,B03-C03,B03-C05
+B03-C05,mecanica-termodinamica-y-transferencia-de-calor--termodinamica-de-sustancias-y-mezclas,B03,5,Termodinámica de sustancias y mezclas,preliminary,curriculum/B03/C05.md,B03-C04,B03-C06
+B03-C06,mecanica-termodinamica-y-transferencia-de-calor--ciclos-termodinamicos-y-eficiencia,B03,6,Ciclos termodinámicos y eficiencia,preliminary,curriculum/B03/C06.md,B03-C05,B03-C07
+B03-C07,mecanica-termodinamica-y-transferencia-de-calor--conduccion-conveccion-y-radiacion,B03,7,"Conducción, convección y radiación",preliminary,curriculum/B03/C07.md,B03-C06,B03-C08
+B03-C08,mecanica-termodinamica-y-transferencia-de-calor--intercambiadores-de-calor,B03,8,Intercambiadores de calor,preliminary,curriculum/B03/C08.md,B03-C07,B03-C09
+B03-C09,mecanica-termodinamica-y-transferencia-de-calor--fluidos-bombas-y-perdidas-de-carga,B03,9,"Fluidos, bombas y pérdidas de carga",preliminary,curriculum/B03/C09.md,B03-C08,B03-C10
+B03-C10,mecanica-termodinamica-y-transferencia-de-calor--exergia-y-calidad-de-energia,B03,10,Exergía y calidad de energía,preliminary,curriculum/B03/C10.md,B03-C09,B03-C11
+B03-C11,mecanica-termodinamica-y-transferencia-de-calor--balances-termicos-de-edificios,B03,11,Balances térmicos de edificios,preliminary,curriculum/B03/C11.md,B03-C10,B03-C12
+B03-C12,mecanica-termodinamica-y-transferencia-de-calor--simulacion-de-sistemas-termicos,B03,12,Simulación de sistemas térmicos,preliminary,curriculum/B03/C12.md,B03-C11,B03-C13
+B03-C13,mecanica-termodinamica-y-transferencia-de-calor--validacion-de-resultados-experimentales,B03,13,Validación de resultados experimentales,preliminary,curriculum/B03/C13.md,B03-C12,B04-C01
+B04-C01,electricidad-magnetismo-y-circuitos--carga-campo-y-potencial-electrico,B04,1,"Carga, campo y potencial eléctrico",preliminary,curriculum/B04/C01.md,B03-C13,B04-C02
+B04-C02,electricidad-magnetismo-y-circuitos--corriente-resistencia-y-ley-de-ohm,B04,2,"Corriente, resistencia y ley de Ohm",preliminary,curriculum/B04/C02.md,B04-C01,B04-C03
+B04-C03,electricidad-magnetismo-y-circuitos--circuitos-dc-y-leyes-de-kirchhoff,B04,3,Circuitos DC y leyes de Kirchhoff,preliminary,curriculum/B04/C03.md,B04-C02,B04-C04
+B04-C04,electricidad-magnetismo-y-circuitos--campos-magneticos-e-induccion,B04,4,Campos magnéticos e inducción,preliminary,curriculum/B04/C04.md,B04-C03,B04-C05
+B04-C05,electricidad-magnetismo-y-circuitos--corriente-alterna-y-fasores,B04,5,Corriente alterna y fasores,preliminary,curriculum/B04/C05.md,B04-C04,B04-C06
+B04-C06,electricidad-magnetismo-y-circuitos--potencia-activa-reactiva-y-aparente,B04,6,"Potencia activa, reactiva y aparente",preliminary,curriculum/B04/C06.md,B04-C05,B04-C07
+B04-C07,electricidad-magnetismo-y-circuitos--sistemas-trifasicos,B04,7,Sistemas trifásicos,preliminary,curriculum/B04/C07.md,B04-C06,B04-C08
+B04-C08,electricidad-magnetismo-y-circuitos--transformadores-y-maquinas-electricas,B04,8,Transformadores y máquinas eléctricas,preliminary,curriculum/B04/C08.md,B04-C07,B04-C09
+B04-C09,electricidad-magnetismo-y-circuitos--medicion-electrica-segura-en-simulacion,B04,9,Medición eléctrica segura en simulación,preliminary,curriculum/B04/C09.md,B04-C08,B04-C10
+B04-C10,electricidad-magnetismo-y-circuitos--calidad-de-energia-y-armonicos,B04,10,Calidad de energía y armónicos,preliminary,curriculum/B04/C10.md,B04-C09,B04-C11
+B04-C11,electricidad-magnetismo-y-circuitos--puesta-a-tierra-y-proteccion-fundamentos,B04,11,Puesta a tierra y protección: fundamentos,preliminary,curriculum/B04/C11.md,B04-C10,B04-C12
+B04-C12,electricidad-magnetismo-y-circuitos--normas-y-limites-del-trabajo-habilitado,B04,12,Normas y límites del trabajo habilitado,preliminary,curriculum/B04/C12.md,B04-C11,B04-C13
+B04-C13,electricidad-magnetismo-y-circuitos--analisis-de-circuitos-con-simuladores,B04,13,Análisis de circuitos con simuladores,preliminary,curriculum/B04/C13.md,B04-C12,B05-C01
+B05-C01,electronica-de-potencia-control-y-conversion--semiconductores-y-conmutacion,B05,1,Semiconductores y conmutación,preliminary,curriculum/B05/C01.md,B04-C13,B05-C02
+B05-C02,electronica-de-potencia-control-y-conversion--rectificadores-e-inversores-principios,B05,2,Rectificadores e inversores: principios,preliminary,curriculum/B05/C02.md,B05-C01,B05-C03
+B05-C03,electronica-de-potencia-control-y-conversion--convertidores-dc-dc,B05,3,Convertidores DC-DC,preliminary,curriculum/B05/C03.md,B05-C02,B05-C04
+B05-C04,electronica-de-potencia-control-y-conversion--modulacion-y-control-de-potencia,B05,4,Modulación y control de potencia,preliminary,curriculum/B05/C04.md,B05-C03,B05-C05
+B05-C05,electronica-de-potencia-control-y-conversion--control-de-motores-y-variadores,B05,5,Control de motores y variadores,preliminary,curriculum/B05/C05.md,B05-C04,B05-C06
+B05-C06,electronica-de-potencia-control-y-conversion--filtrado-y-compatibilidad-electromagnetica,B05,6,Filtrado y compatibilidad electromagnética,preliminary,curriculum/B05/C06.md,B05-C05,B05-C07
+B05-C07,electronica-de-potencia-control-y-conversion--modelado-de-sistemas-dinamicos,B05,7,Modelado de sistemas dinámicos,preliminary,curriculum/B05/C07.md,B05-C06,B05-C08
+B05-C08,electronica-de-potencia-control-y-conversion--control-pid-y-estabilidad,B05,8,Control PID y estabilidad,preliminary,curriculum/B05/C08.md,B05-C07,B05-C09
+B05-C09,electronica-de-potencia-control-y-conversion--sistemas-embebidos-y-sensores,B05,9,Sistemas embebidos y sensores,preliminary,curriculum/B05/C09.md,B05-C08,B05-C10
+B05-C10,electronica-de-potencia-control-y-conversion--control-de-convertidores-conectados-a-red,B05,10,Control de convertidores conectados a red,preliminary,curriculum/B05/C10.md,B05-C09,B05-C11
+B05-C11,electronica-de-potencia-control-y-conversion--protecciones-y-fallas-analisis-conceptual,B05,11,Protecciones y fallas: análisis conceptual,preliminary,curriculum/B05/C11.md,B05-C10,B05-C12
+B05-C12,electronica-de-potencia-control-y-conversion--simulacion-de-convertidores-y-control,B05,12,Simulación de convertidores y control,preliminary,curriculum/B05/C12.md,B05-C11,B06-C01
+B06-C01,recursos-energeticos-geografia-y-planificacion-territorial--inventario-de-recursos-y-potencial-tecnico,B06,1,Inventario de recursos y potencial técnico,preliminary,curriculum/B06/C01.md,B05-C12,B06-C02
+B06-C02,recursos-energeticos-geografia-y-planificacion-territorial--radiacion-solar-y-variabilidad,B06,2,Radiación solar y variabilidad,preliminary,curriculum/B06/C02.md,B06-C01,B06-C03
+B06-C03,recursos-energeticos-geografia-y-planificacion-territorial--vientos-y-recursos-eolicos,B06,3,Vientos y recursos eólicos,preliminary,curriculum/B06/C03.md,B06-C02,B06-C04
+B06-C04,recursos-energeticos-geografia-y-planificacion-territorial--cuencas-hidricas-y-disponibilidad,B06,4,Cuencas hídricas y disponibilidad,preliminary,curriculum/B06/C04.md,B06-C03,B06-C05
+B06-C05,recursos-energeticos-geografia-y-planificacion-territorial--gradiente-geotermico,B06,5,Gradiente geotérmico,preliminary,curriculum/B06/C05.md,B06-C04,B06-C06
+B06-C06,recursos-energeticos-geografia-y-planificacion-territorial--biomasa-y-flujos-de-residuos,B06,6,Biomasa y flujos de residuos,preliminary,curriculum/B06/C06.md,B06-C05,B06-C07
+B06-C07,recursos-energeticos-geografia-y-planificacion-territorial--energia-marina-recursos-y-restricciones,B06,7,Energía marina: recursos y restricciones,preliminary,curriculum/B06/C07.md,B06-C06,B06-C08
+B06-C08,recursos-energeticos-geografia-y-planificacion-territorial--recursos-fosiles-y-limites,B06,8,Recursos fósiles y límites,preliminary,curriculum/B06/C08.md,B06-C07,B06-C09
+B06-C09,recursos-energeticos-geografia-y-planificacion-territorial--evaluacion-de-potencial-con-sig,B06,9,Evaluación de potencial con SIG,preliminary,curriculum/B06/C09.md,B06-C08,B06-C10
+B06-C10,recursos-energeticos-geografia-y-planificacion-territorial--restricciones-territoriales-y-ambientales,B06,10,Restricciones territoriales y ambientales,preliminary,curriculum/B06/C10.md,B06-C09,B06-C11
+B06-C11,recursos-energeticos-geografia-y-planificacion-territorial--interaccion-con-agricultura-forestal-mineria-y-mar,B06,11,"Interacción con agricultura, forestal, minería y mar",preliminary,curriculum/B06/C11.md,B06-C10,B06-C12
+B06-C12,recursos-energeticos-geografia-y-planificacion-territorial--seleccion-multicriterio-de-tecnologias,B06,12,Selección multicriterio de tecnologías,preliminary,curriculum/B06/C12.md,B06-C11,B07-C01
+B07-C01,combustibles-fosiles-y-sistemas-termicos--formacion-y-tipos-de-combustibles-fosiles,B07,1,Formación y tipos de combustibles fósiles,preliminary,curriculum/B07/C01.md,B06-C12,B07-C02
+B07-C02,combustibles-fosiles-y-sistemas-termicos--exploracion-y-suministro-a-nivel-conceptual,B07,2,Exploración y suministro a nivel conceptual,preliminary,curriculum/B07/C02.md,B07-C01,B07-C03
+B07-C03,combustibles-fosiles-y-sistemas-termicos--refinacion-y-derivados-principios,B07,3,Refinación y derivados: principios,preliminary,curriculum/B07/C03.md,B07-C02,B07-C04
+B07-C04,combustibles-fosiles-y-sistemas-termicos--gas-natural-y-cadenas-logisticas,B07,4,Gas natural y cadenas logísticas,preliminary,curriculum/B07/C04.md,B07-C03,B07-C05
+B07-C05,combustibles-fosiles-y-sistemas-termicos--combustion-emisiones-y-eficiencia,B07,5,"Combustión, emisiones y eficiencia",preliminary,curriculum/B07/C05.md,B07-C04,B07-C06
+B07-C06,combustibles-fosiles-y-sistemas-termicos--centrales-termicas-y-ciclos-de-vapor,B07,6,Centrales térmicas y ciclos de vapor,preliminary,curriculum/B07/C06.md,B07-C05,B07-C07
+B07-C07,combustibles-fosiles-y-sistemas-termicos--turbinas-de-gas-y-ciclos-combinados,B07,7,Turbinas de gas y ciclos combinados,preliminary,curriculum/B07/C07.md,B07-C06,B07-C08
+B07-C08,combustibles-fosiles-y-sistemas-termicos--cogeneracion-de-calor-y-electricidad,B07,8,Cogeneración de calor y electricidad,preliminary,curriculum/B07/C08.md,B07-C07,B07-C09
+B07-C09,combustibles-fosiles-y-sistemas-termicos--calderas-y-equipos-termicos-funcionamiento-conceptual,B07,9,Calderas y equipos térmicos: funcionamiento conceptual,preliminary,curriculum/B07/C09.md,B07-C08,B07-C10
+B07-C10,combustibles-fosiles-y-sistemas-termicos--control-de-emisiones-y-contaminacion,B07,10,Control de emisiones y contaminación,preliminary,curriculum/B07/C10.md,B07-C09,B07-C11
+B07-C11,combustibles-fosiles-y-sistemas-termicos--riesgos-transicion-y-activos-varados,B07,11,"Riesgos, transición y activos varados",preliminary,curriculum/B07/C11.md,B07-C10,B07-C12
+B07-C12,combustibles-fosiles-y-sistemas-termicos--descarbonizacion-de-instalaciones-existentes,B07,12,Descarbonización de instalaciones existentes,preliminary,curriculum/B07/C12.md,B07-C11,B08-C01
+B08-C01,energia-solar-fotovoltaica--geometria-solar-y-recurso-radiativo,B08,1,Geometría solar y recurso radiativo,preliminary,curriculum/B08/C01.md,B07-C12,B08-C02
+B08-C02,energia-solar-fotovoltaica--principios-de-efecto-fotovoltaico,B08,2,Principios de efecto fotovoltaico,preliminary,curriculum/B08/C02.md,B08-C01,B08-C03
+B08-C03,energia-solar-fotovoltaica--tecnologias-de-celdas-y-modulos,B08,3,Tecnologías de celdas y módulos,preliminary,curriculum/B08/C03.md,B08-C02,B08-C04
+B08-C04,energia-solar-fotovoltaica--curvas-corriente-tension-y-rendimiento,B08,4,Curvas corriente-tensión y rendimiento,preliminary,curriculum/B08/C04.md,B08-C03,B08-C05
+B08-C05,energia-solar-fotovoltaica--configuracion-de-arreglos-diseno-conceptual,B08,5,Configuración de arreglos: diseño conceptual,preliminary,curriculum/B08/C05.md,B08-C04,B08-C06
+B08-C06,energia-solar-fotovoltaica--inversores-y-seguimiento-de-maxima-potencia,B08,6,Inversores y seguimiento de máxima potencia,preliminary,curriculum/B08/C06.md,B08-C05,B08-C07
+B08-C07,energia-solar-fotovoltaica--perdidas-sombras-y-temperatura,B08,7,"Pérdidas, sombras y temperatura",preliminary,curriculum/B08/C07.md,B08-C06,B08-C08
+B08-C08,energia-solar-fotovoltaica--evaluacion-de-generacion-y-series-temporales,B08,8,Evaluación de generación y series temporales,preliminary,curriculum/B08/C08.md,B08-C07,B08-C09
+B08-C09,energia-solar-fotovoltaica--conexion-a-red-y-autoconsumo-requisitos-por-verificar,B08,9,Conexión a red y autoconsumo: requisitos por verificar,preliminary,curriculum/B08/C09.md,B08-C08,B08-C10
+B08-C10,energia-solar-fotovoltaica--operacion-y-mantenimiento-autorizado-de-sistemas-fotovoltaicos,B08,10,Operación y mantenimiento autorizado de sistemas fotovoltaicos,preliminary,curriculum/B08/C10.md,B08-C09,B08-C11
+B08-C11,energia-solar-fotovoltaica--degradacion-y-reciclaje-de-modulos,B08,11,Degradación y reciclaje de módulos,preliminary,curriculum/B08/C11.md,B08-C10,B08-C12
+B08-C12,energia-solar-fotovoltaica--evaluacion-economica-y-ambiental,B08,12,Evaluación económica y ambiental,preliminary,curriculum/B08/C12.md,B08-C11,B08-C13
+B08-C13,energia-solar-fotovoltaica--simulacion-de-sistema-fotovoltaico,B08,13,Simulación de sistema fotovoltaico,preliminary,curriculum/B08/C13.md,B08-C12,B09-C01
+B09-C01,energia-solar-termica-y-concentracion--captadores-solares-termicos,B09,1,Captadores solares térmicos,preliminary,curriculum/B09/C01.md,B08-C13,B09-C02
+B09-C02,energia-solar-termica-y-concentracion--balance-de-radiacion-y-perdidas,B09,2,Balance de radiación y pérdidas,preliminary,curriculum/B09/C02.md,B09-C01,B09-C03
+B09-C03,energia-solar-termica-y-concentracion--calentamiento-de-agua-sanitaria,B09,3,Calentamiento de agua sanitaria,preliminary,curriculum/B09/C03.md,B09-C02,B09-C04
+B09-C04,energia-solar-termica-y-concentracion--calor-solar-para-procesos,B09,4,Calor solar para procesos,preliminary,curriculum/B09/C04.md,B09-C03,B09-C05
+B09-C05,energia-solar-termica-y-concentracion--tecnologias-de-concentracion-solar,B09,5,Tecnologías de concentración solar,preliminary,curriculum/B09/C05.md,B09-C04,B09-C06
+B09-C06,energia-solar-termica-y-concentracion--fluidos-termicos-y-almacenamiento,B09,6,Fluidos térmicos y almacenamiento,preliminary,curriculum/B09/C06.md,B09-C05,B09-C07
+B09-C07,energia-solar-termica-y-concentracion--ciclos-de-potencia-solar-termica,B09,7,Ciclos de potencia solar térmica,preliminary,curriculum/B09/C07.md,B09-C06,B09-C08
+B09-C08,energia-solar-termica-y-concentracion--evaluacion-de-recurso-y-rendimiento,B09,8,Evaluación de recurso y rendimiento,preliminary,curriculum/B09/C08.md,B09-C07,B09-C09
+B09-C09,energia-solar-termica-y-concentracion--mantenimiento-y-seguridad-tecnica,B09,9,Mantenimiento y seguridad técnica,preliminary,curriculum/B09/C09.md,B09-C08,B09-C10
+B09-C10,energia-solar-termica-y-concentracion--integracion-termica-industrial,B09,10,Integración térmica industrial,preliminary,curriculum/B09/C10.md,B09-C09,B09-C11
+B09-C11,energia-solar-termica-y-concentracion--comparacion-tecnologica-y-economica,B09,11,Comparación tecnológica y económica,preliminary,curriculum/B09/C11.md,B09-C10,B10-C01
+B10-C01,energia-eolica-terrestre-y-marina--meteorologia-del-recurso-y-perfiles-de-viento,B10,1,Meteorología del recurso y perfiles de viento,preliminary,curriculum/B10/C01.md,B09-C11,B10-C02
+B10-C02,energia-eolica-terrestre-y-marina--distribuciones-de-velocidad,B10,2,Distribuciones de velocidad,preliminary,curriculum/B10/C02.md,B10-C01,B10-C03
+B10-C03,energia-eolica-terrestre-y-marina--aerodinamica-de-rotores,B10,3,Aerodinámica de rotores,preliminary,curriculum/B10/C03.md,B10-C02,B10-C04
+B10-C04,energia-eolica-terrestre-y-marina--curva-de-potencia-y-produccion,B10,4,Curva de potencia y producción,preliminary,curriculum/B10/C04.md,B10-C03,B10-C05
+B10-C05,energia-eolica-terrestre-y-marina--tecnologias-de-aerogeneradores,B10,5,Tecnologías de aerogeneradores,preliminary,curriculum/B10/C05.md,B10-C04,B10-C06
+B10-C06,energia-eolica-terrestre-y-marina--implantacion-y-estelas,B10,6,Implantación y estelas,preliminary,curriculum/B10/C06.md,B10-C05,B10-C07
+B10-C07,energia-eolica-terrestre-y-marina--medicion-incertidumbre-y-campanas,B10,7,"Medición, incertidumbre y campañas",preliminary,curriculum/B10/C07.md,B10-C06,B10-C08
+B10-C08,energia-eolica-terrestre-y-marina--cimentaciones-y-sistemas-offshore-fundamentos,B10,8,Cimentaciones y sistemas offshore: fundamentos,preliminary,curriculum/B10/C08.md,B10-C07,B10-C09
+B10-C09,energia-eolica-terrestre-y-marina--conexion-y-control-de-parques,B10,9,Conexión y control de parques,preliminary,curriculum/B10/C09.md,B10-C08,B10-C10
+B10-C10,energia-eolica-terrestre-y-marina--operacion-y-mantenimiento-autorizado-de-aerogeneradores,B10,10,Operación y mantenimiento autorizado de aerogeneradores,preliminary,curriculum/B10/C10.md,B10-C09,B10-C11
+B10-C11,energia-eolica-terrestre-y-marina--biodiversidad-ruido-y-paisaje,B10,11,"Biodiversidad, ruido y paisaje",preliminary,curriculum/B10/C11.md,B10-C10,B10-C12
+B10-C12,energia-eolica-terrestre-y-marina--repotenciacion-y-circularidad,B10,12,Repotenciación y circularidad,preliminary,curriculum/B10/C12.md,B10-C11,B10-C13
+B10-C13,energia-eolica-terrestre-y-marina--evaluacion-de-proyectos-eolicos,B10,13,Evaluación de proyectos eólicos,preliminary,curriculum/B10/C13.md,B10-C12,B11-C01
+B11-C01,hidroelectricidad-energia-marina-y-sistemas-hidricos--hidrologia-y-series-de-caudales,B11,1,Hidrología y series de caudales,preliminary,curriculum/B11/C01.md,B10-C13,B11-C02
+B11-C02,hidroelectricidad-energia-marina-y-sistemas-hidricos--potencial-hidraulico-y-altura,B11,2,Potencial hidráulico y altura,preliminary,curriculum/B11/C02.md,B11-C01,B11-C03
+B11-C03,hidroelectricidad-energia-marina-y-sistemas-hidricos--tipos-de-centrales-hidroelectricas,B11,3,Tipos de centrales hidroeléctricas,preliminary,curriculum/B11/C03.md,B11-C02,B11-C04
+B11-C04,hidroelectricidad-energia-marina-y-sistemas-hidricos--turbinas-y-maquinas-hidraulicas,B11,4,Turbinas y máquinas hidráulicas,preliminary,curriculum/B11/C04.md,B11-C03,B11-C05
+B11-C05,hidroelectricidad-energia-marina-y-sistemas-hidricos--embalses-pasada-y-pequenas-centrales,B11,5,"Embalses, pasada y pequeñas centrales",preliminary,curriculum/B11/C05.md,B11-C04,B11-C06
+B11-C06,hidroelectricidad-energia-marina-y-sistemas-hidricos--regulacion-sedimentos-y-ecosistemas,B11,6,"Regulación, sedimentos y ecosistemas",preliminary,curriculum/B11/C06.md,B11-C05,B11-C07
+B11-C07,hidroelectricidad-energia-marina-y-sistemas-hidricos--bombeo-hidroelectrico-y-almacenamiento,B11,7,Bombeo hidroeléctrico y almacenamiento,preliminary,curriculum/B11/C07.md,B11-C06,B11-C08
+B11-C08,hidroelectricidad-energia-marina-y-sistemas-hidricos--mareomotriz-undimotriz-y-corrientes,B11,8,"Mareomotriz, undimotriz y corrientes",preliminary,curriculum/B11/C08.md,B11-C07,B11-C09
+B11-C09,hidroelectricidad-energia-marina-y-sistemas-hidricos--conversion-de-energia-oceanica-principios,B11,9,Conversión de energía oceánica: principios,preliminary,curriculum/B11/C09.md,B11-C08,B11-C10
+B11-C10,hidroelectricidad-energia-marina-y-sistemas-hidricos--integracion-electrica-y-operacion,B11,10,Integración eléctrica y operación,preliminary,curriculum/B11/C10.md,B11-C09,B11-C11
+B11-C11,hidroelectricidad-energia-marina-y-sistemas-hidricos--impactos-sobre-agua-pesca-y-comunidades,B11,11,"Impactos sobre agua, pesca y comunidades",preliminary,curriculum/B11/C11.md,B11-C10,B11-C12
+B11-C12,hidroelectricidad-energia-marina-y-sistemas-hidricos--evaluacion-comparativa-de-proyectos,B11,12,Evaluación comparativa de proyectos,preliminary,curriculum/B11/C12.md,B11-C11,B12-C01
+B12-C01,geotermia-geologia-y-aprovechamiento-termico--calor-interno-terrestre-y-gradientes,B12,1,Calor interno terrestre y gradientes,preliminary,curriculum/B12/C01.md,B11-C12,B12-C02
+B12-C02,geotermia-geologia-y-aprovechamiento-termico--sistemas-hidrotermales,B12,2,Sistemas hidrotermales,preliminary,curriculum/B12/C02.md,B12-C01,B12-C03
+B12-C03,geotermia-geologia-y-aprovechamiento-termico--exploracion-geotermica-conceptual,B12,3,Exploración geotérmica conceptual,preliminary,curriculum/B12/C03.md,B12-C02,B12-C04
+B12-C04,geotermia-geologia-y-aprovechamiento-termico--reservorios-y-transporte-de-fluidos,B12,4,Reservorios y transporte de fluidos,preliminary,curriculum/B12/C04.md,B12-C03,B12-C05
+B12-C05,geotermia-geologia-y-aprovechamiento-termico--tecnologias-de-generacion-geotermica,B12,5,Tecnologías de generación geotérmica,preliminary,curriculum/B12/C05.md,B12-C04,B12-C06
+B12-C06,geotermia-geologia-y-aprovechamiento-termico--bombas-de-calor-geotermicas,B12,6,Bombas de calor geotérmicas,preliminary,curriculum/B12/C06.md,B12-C05,B12-C07
+B12-C07,geotermia-geologia-y-aprovechamiento-termico--usos-directos-de-baja-entalpia,B12,7,Usos directos de baja entalpía,preliminary,curriculum/B12/C07.md,B12-C06,B12-C08
+B12-C08,geotermia-geologia-y-aprovechamiento-termico--gestion-del-agua-y-reinyeccion,B12,8,Gestión del agua y reinyección,preliminary,curriculum/B12/C08.md,B12-C07,B12-C09
+B12-C09,geotermia-geologia-y-aprovechamiento-termico--riesgos-geologicos-y-monitoreo,B12,9,Riesgos geológicos y monitoreo,preliminary,curriculum/B12/C09.md,B12-C08,B12-C10
+B12-C10,geotermia-geologia-y-aprovechamiento-termico--evaluacion-ambiental-y-viabilidad,B12,10,Evaluación ambiental y viabilidad,preliminary,curriculum/B12/C10.md,B12-C09,B12-C11
+B12-C11,geotermia-geologia-y-aprovechamiento-termico--integracion-termica-con-edificios-e-industria,B12,11,Integración térmica con edificios e industria,preliminary,curriculum/B12/C11.md,B12-C10,B13-C01
+B13-C01,bioenergia-biomasa-y-residuos--composicion-y-disponibilidad-de-biomasa,B13,1,Composición y disponibilidad de biomasa,preliminary,curriculum/B13/C01.md,B12-C11,B13-C02
+B13-C02,bioenergia-biomasa-y-residuos--evaluacion-de-sostenibilidad-de-residuos,B13,2,Evaluación de sostenibilidad de residuos,preliminary,curriculum/B13/C02.md,B13-C01,B13-C03
+B13-C03,bioenergia-biomasa-y-residuos--combustion-y-cogeneracion-de-biomasa,B13,3,Combustión y cogeneración de biomasa,preliminary,curriculum/B13/C03.md,B13-C02,B13-C04
+B13-C04,bioenergia-biomasa-y-residuos--digestion-anaerobia-y-biogas-principios,B13,4,Digestión anaerobia y biogás: principios,preliminary,curriculum/B13/C04.md,B13-C03,B13-C05
+B13-C05,bioenergia-biomasa-y-residuos--biometano-y-calidad-del-combustible,B13,5,Biometano y calidad del combustible,preliminary,curriculum/B13/C05.md,B13-C04,B13-C06
+B13-C06,bioenergia-biomasa-y-residuos--biocombustibles-liquidos-y-rutas-de-produccion,B13,6,Biocombustibles líquidos y rutas de producción,preliminary,curriculum/B13/C06.md,B13-C05,B13-C07
+B13-C07,bioenergia-biomasa-y-residuos--gasificacion-y-pirolisis-a-nivel-conceptual,B13,7,Gasificación y pirólisis a nivel conceptual,preliminary,curriculum/B13/C07.md,B13-C06,B13-C08
+B13-C08,bioenergia-biomasa-y-residuos--valorizacion-energetica-de-residuos-y-jerarquia-de-gestion,B13,8,Valorización energética de residuos y jerarquía de gestión,preliminary,curriculum/B13/C08.md,B13-C07,B13-C09
+B13-C09,bioenergia-biomasa-y-residuos--emisiones-calidad-del-aire-y-balances,B13,9,"Emisiones, calidad del aire y balances",preliminary,curriculum/B13/C09.md,B13-C08,B13-C10
+B13-C10,bioenergia-biomasa-y-residuos--relacion-con-bosques-agricultura-y-alimentos,B13,10,"Relación con bosques, agricultura y alimentos",preliminary,curriculum/B13/C10.md,B13-C09,B13-C11
+B13-C11,bioenergia-biomasa-y-residuos--economia-circular-y-certificacion,B13,11,Economía circular y certificación,preliminary,curriculum/B13/C11.md,B13-C10,B13-C12
+B13-C12,bioenergia-biomasa-y-residuos--evaluacion-de-proyectos-y-limites-ecologicos,B13,12,Evaluación de proyectos y límites ecológicos,preliminary,curriculum/B13/C12.md,B13-C11,B14-C01
+B14-C01,energia-nuclear-ciencia-y-seguridad--estructura-del-atomo-e-isotopos,B14,1,Estructura del átomo e isótopos,preliminary,curriculum/B14/C01.md,B13-C12,B14-C02
+B14-C02,energia-nuclear-ciencia-y-seguridad--radiactividad-y-vida-media,B14,2,Radiactividad y vida media,preliminary,curriculum/B14/C02.md,B14-C01,B14-C03
+B14-C03,energia-nuclear-ciencia-y-seguridad--fision-fusion-y-balances-energeticos,B14,3,"Fisión, fusión y balances energéticos",preliminary,curriculum/B14/C03.md,B14-C02,B14-C04
+B14-C04,energia-nuclear-ciencia-y-seguridad--principios-de-reactores-para-generacion-electrica,B14,4,Principios de reactores para generación eléctrica,preliminary,curriculum/B14/C04.md,B14-C03,B14-C05
+B14-C05,energia-nuclear-ciencia-y-seguridad--ciclo-nuclear-y-responsabilidades-institucionales,B14,5,Ciclo nuclear y responsabilidades institucionales,preliminary,curriculum/B14/C05.md,B14-C04,B14-C06
+B14-C06,energia-nuclear-ciencia-y-seguridad--radioproteccion-y-cultura-de-seguridad,B14,6,Radioprotección y cultura de seguridad,preliminary,curriculum/B14/C06.md,B14-C05,B14-C07
+B14-C07,energia-nuclear-ciencia-y-seguridad--gestion-de-residuos-radiactivos-principios,B14,7,Gestión de residuos radiactivos: principios,preliminary,curriculum/B14/C07.md,B14-C06,B14-C08
+B14-C08,energia-nuclear-ciencia-y-seguridad--barreras-de-seguridad-y-defensa-en-profundidad,B14,8,Barreras de seguridad y defensa en profundidad,preliminary,curriculum/B14/C08.md,B14-C07,B14-C09
+B14-C09,energia-nuclear-ciencia-y-seguridad--aplicaciones-no-electricas-y-medicina-a-nivel-general,B14,9,Aplicaciones no eléctricas y medicina a nivel general,preliminary,curriculum/B14/C09.md,B14-C08,B14-C10
+B14-C10,energia-nuclear-ciencia-y-seguridad--evaluacion-ambiental-y-riesgo,B14,10,Evaluación ambiental y riesgo,preliminary,curriculum/B14/C10.md,B14-C09,B14-C11
+B14-C11,energia-nuclear-ciencia-y-seguridad--gobernanza-fiscalizacion-y-salvaguardias,B14,11,"Gobernanza, fiscalización y salvaguardias",preliminary,curriculum/B14/C11.md,B14-C10,B14-C12
+B14-C12,energia-nuclear-ciencia-y-seguridad--comparacion-energetica-sin-instrucciones-operacionales-sensibles,B14,12,Comparación energética sin instrucciones operacionales sensibles,preliminary,curriculum/B14/C12.md,B14-C11,B15-C01
+B15-C01,hidrogeno-amoniaco-y-portadores-energeticos--propiedades-y-funcion-del-hidrogeno,B15,1,Propiedades y función del hidrógeno,preliminary,curriculum/B15/C01.md,B14-C12,B15-C02
+B15-C02,hidrogeno-amoniaco-y-portadores-energeticos--rutas-de-produccion-y-emisiones-de-ciclo-de-vida,B15,2,Rutas de producción y emisiones de ciclo de vida,preliminary,curriculum/B15/C02.md,B15-C01,B15-C03
+B15-C03,hidrogeno-amoniaco-y-portadores-energeticos--electrolisis-y-eficiencia-energetica,B15,3,Electrólisis y eficiencia energética,preliminary,curriculum/B15/C03.md,B15-C02,B15-C04
+B15-C04,hidrogeno-amoniaco-y-portadores-energeticos--celdas-de-combustible-principios,B15,4,Celdas de combustible: principios,preliminary,curriculum/B15/C04.md,B15-C03,B15-C05
+B15-C05,hidrogeno-amoniaco-y-portadores-energeticos--almacenamiento-y-transporte-comparacion-conceptual,B15,5,Almacenamiento y transporte: comparación conceptual,preliminary,curriculum/B15/C05.md,B15-C04,B15-C06
+B15-C06,hidrogeno-amoniaco-y-portadores-energeticos--amoniaco-y-combustibles-derivados,B15,6,Amoníaco y combustibles derivados,preliminary,curriculum/B15/C06.md,B15-C05,B15-C07
+B15-C07,hidrogeno-amoniaco-y-portadores-energeticos--usos-industriales-y-movilidad-pertinencia,B15,7,Usos industriales y movilidad: pertinencia,preliminary,curriculum/B15/C07.md,B15-C06,B15-C08
+B15-C08,hidrogeno-amoniaco-y-portadores-energeticos--agua-electricidad-y-territorio,B15,8,"Agua, electricidad y territorio",preliminary,curriculum/B15/C08.md,B15-C07,B15-C09
+B15-C09,hidrogeno-amoniaco-y-portadores-energeticos--riesgos-y-gestion-por-profesionales-habilitados,B15,9,Riesgos y gestión por profesionales habilitados,preliminary,curriculum/B15/C09.md,B15-C08,B15-C10
+B15-C10,hidrogeno-amoniaco-y-portadores-energeticos--certificacion-y-criterios-de-origen,B15,10,Certificación y criterios de origen,preliminary,curriculum/B15/C10.md,B15-C09,B15-C11
+B15-C11,hidrogeno-amoniaco-y-portadores-energeticos--mercados-costos-y-demanda-potencial,B15,11,"Mercados, costos y demanda potencial",preliminary,curriculum/B15/C11.md,B15-C10,B15-C12
+B15-C12,hidrogeno-amoniaco-y-portadores-energeticos--evaluacion-tecnico-economica-de-proyectos,B15,12,Evaluación técnico-económica de proyectos,preliminary,curriculum/B15/C12.md,B15-C11,B16-C01
+B16-C01,almacenamiento-electroquimico-termico-y-mecanico--capacidad-potencia-duracion-y-eficiencia,B16,1,"Capacidad, potencia, duración y eficiencia",preliminary,curriculum/B16/C01.md,B15-C12,B16-C02
+B16-C02,almacenamiento-electroquimico-termico-y-mecanico--principios-electroquimicos-de-baterias,B16,2,Principios electroquímicos de baterías,preliminary,curriculum/B16/C02.md,B16-C01,B16-C03
+B16-C03,almacenamiento-electroquimico-termico-y-mecanico--tecnologias-de-ion-litio-y-alternativas,B16,3,Tecnologías de ion-litio y alternativas,preliminary,curriculum/B16/C03.md,B16-C02,B16-C04
+B16-C04,almacenamiento-electroquimico-termico-y-mecanico--estado-de-carga-y-salud-de-baterias,B16,4,Estado de carga y salud de baterías,preliminary,curriculum/B16/C04.md,B16-C03,B16-C05
+B16-C05,almacenamiento-electroquimico-termico-y-mecanico--sistemas-bms-y-protecciones-fundamentos,B16,5,Sistemas BMS y protecciones: fundamentos,preliminary,curriculum/B16/C05.md,B16-C04,B16-C06
+B16-C06,almacenamiento-electroquimico-termico-y-mecanico--degradacion-y-vida-util,B16,6,Degradación y vida útil,preliminary,curriculum/B16/C06.md,B16-C05,B16-C07
+B16-C07,almacenamiento-electroquimico-termico-y-mecanico--almacenamiento-termico-sensible-y-latente,B16,7,Almacenamiento térmico sensible y latente,preliminary,curriculum/B16/C07.md,B16-C06,B16-C08
+B16-C08,almacenamiento-electroquimico-termico-y-mecanico--volantes-aire-comprimido-y-bombeo,B16,8,"Volantes, aire comprimido y bombeo",preliminary,curriculum/B16/C08.md,B16-C07,B16-C09
+B16-C09,almacenamiento-electroquimico-termico-y-mecanico--supercapacitores-y-aplicaciones,B16,9,Supercapacitores y aplicaciones,preliminary,curriculum/B16/C09.md,B16-C08,B16-C10
+B16-C10,almacenamiento-electroquimico-termico-y-mecanico--dimensionamiento-conceptual-y-simulacion,B16,10,Dimensionamiento conceptual y simulación,preliminary,curriculum/B16/C10.md,B16-C09,B16-C11
+B16-C11,almacenamiento-electroquimico-termico-y-mecanico--gestion-de-riesgos-y-reciclaje,B16,11,Gestión de riesgos y reciclaje,preliminary,curriculum/B16/C11.md,B16-C10,B16-C12
+B16-C12,almacenamiento-electroquimico-termico-y-mecanico--mercado-y-servicios-de-almacenamiento,B16,12,Mercado y servicios de almacenamiento,preliminary,curriculum/B16/C12.md,B16-C11,B16-C13
+B16-C13,almacenamiento-electroquimico-termico-y-mecanico--evaluacion-de-escenarios-de-operacion,B16,13,Evaluación de escenarios de operación,preliminary,curriculum/B16/C13.md,B16-C12,B17-C01
+B17-C01,generacion-despacho-y-sistemas-electricos-de-potencia--arquitectura-de-un-sistema-electrico,B17,1,Arquitectura de un sistema eléctrico,preliminary,curriculum/B17/C01.md,B16-C13,B17-C02
+B17-C02,generacion-despacho-y-sistemas-electricos-de-potencia--generacion-centralizada-y-distribuida,B17,2,Generación centralizada y distribuida,preliminary,curriculum/B17/C02.md,B17-C01,B17-C03
+B17-C03,generacion-despacho-y-sistemas-electricos-de-potencia--flujos-de-potencia-y-modelos-de-red,B17,3,Flujos de potencia y modelos de red,preliminary,curriculum/B17/C03.md,B17-C02,B17-C04
+B17-C04,generacion-despacho-y-sistemas-electricos-de-potencia--balance-instantaneo-de-generacion-y-demanda,B17,4,Balance instantáneo de generación y demanda,preliminary,curriculum/B17/C04.md,B17-C03,B17-C05
+B17-C05,generacion-despacho-y-sistemas-electricos-de-potencia--frecuencia-tension-y-reservas,B17,5,"Frecuencia, tensión y reservas",preliminary,curriculum/B17/C05.md,B17-C04,B17-C06
+B17-C06,generacion-despacho-y-sistemas-electricos-de-potencia--despacho-economico-y-restricciones,B17,6,Despacho económico y restricciones,preliminary,curriculum/B17/C06.md,B17-C05,B17-C07
+B17-C07,generacion-despacho-y-sistemas-electricos-de-potencia--unit-commitment-fundamentos,B17,7,Unit commitment: fundamentos,preliminary,curriculum/B17/C07.md,B17-C06,B17-C08
+B17-C08,generacion-despacho-y-sistemas-electricos-de-potencia--flexibilidad-y-generacion-variable,B17,8,Flexibilidad y generación variable,preliminary,curriculum/B17/C08.md,B17-C07,B17-C09
+B17-C09,generacion-despacho-y-sistemas-electricos-de-potencia--estabilidad-electromecanica-conceptos,B17,9,Estabilidad electromecánica: conceptos,preliminary,curriculum/B17/C09.md,B17-C08,B17-C10
+B17-C10,generacion-despacho-y-sistemas-electricos-de-potencia--contingencias-y-criterios-de-confiabilidad,B17,10,Contingencias y criterios de confiabilidad,preliminary,curriculum/B17/C10.md,B17-C09,B17-C11
+B17-C11,generacion-despacho-y-sistemas-electricos-de-potencia--modelos-y-simulacion-de-sistemas-de-potencia,B17,11,Modelos y simulación de sistemas de potencia,preliminary,curriculum/B17/C11.md,B17-C10,B17-C12
+B17-C12,generacion-despacho-y-sistemas-electricos-de-potencia--operacion-coordinada-e-instituciones-chilenas,B17,12,Operación coordinada e instituciones chilenas,preliminary,curriculum/B17/C12.md,B17-C11,B17-C13
+B17-C13,generacion-despacho-y-sistemas-electricos-de-potencia--analisis-de-escenarios-y-evaluacion,B17,13,Análisis de escenarios y evaluación,preliminary,curriculum/B17/C13.md,B17-C12,B18-C01
+B18-C01,transmision-distribucion-y-redes-inteligentes--niveles-de-tension-y-estructura-de-redes,B18,1,Niveles de tensión y estructura de redes,preliminary,curriculum/B18/C01.md,B17-C13,B18-C02
+B18-C02,transmision-distribucion-y-redes-inteligentes--lineas-y-cables-principios,B18,2,Líneas y cables: principios,preliminary,curriculum/B18/C02.md,B18-C01,B18-C03
+B18-C03,transmision-distribucion-y-redes-inteligentes--subestaciones-y-equipos-funcionales,B18,3,Subestaciones y equipos funcionales,preliminary,curriculum/B18/C03.md,B18-C02,B18-C04
+B18-C04,transmision-distribucion-y-redes-inteligentes--transformacion-y-perdidas,B18,4,Transformación y pérdidas,preliminary,curriculum/B18/C04.md,B18-C03,B18-C05
+B18-C05,transmision-distribucion-y-redes-inteligentes--protecciones-electricas-y-coordinacion-conceptual,B18,5,Protecciones eléctricas y coordinación conceptual,preliminary,curriculum/B18/C05.md,B18-C04,B18-C06
+B18-C06,transmision-distribucion-y-redes-inteligentes--redes-de-distribucion-y-calidad-de-suministro,B18,6,Redes de distribución y calidad de suministro,preliminary,curriculum/B18/C06.md,B18-C05,B18-C07
+B18-C07,transmision-distribucion-y-redes-inteligentes--generacion-distribuida-y-flujos-bidireccionales,B18,7,Generación distribuida y flujos bidireccionales,preliminary,curriculum/B18/C07.md,B18-C06,B18-C08
+B18-C08,transmision-distribucion-y-redes-inteligentes--medicion-inteligente-y-comunicaciones,B18,8,Medición inteligente y comunicaciones,preliminary,curriculum/B18/C08.md,B18-C07,B18-C09
+B18-C09,transmision-distribucion-y-redes-inteligentes--gestion-de-demanda,B18,9,Gestión de demanda,preliminary,curriculum/B18/C09.md,B18-C08,B18-C10
+B18-C10,transmision-distribucion-y-redes-inteligentes--microredes-y-resiliencia,B18,10,Microredes y resiliencia,preliminary,curriculum/B18/C10.md,B18-C09,B18-C11
+B18-C11,transmision-distribucion-y-redes-inteligentes--interoperabilidad-de-redes-inteligentes,B18,11,Interoperabilidad de redes inteligentes,preliminary,curriculum/B18/C11.md,B18-C10,B18-C12
+B18-C12,transmision-distribucion-y-redes-inteligentes--gestion-de-activos-y-mantenimiento-autorizado,B18,12,Gestión de activos y mantenimiento autorizado,preliminary,curriculum/B18/C12.md,B18-C11,B18-C13
+B18-C13,transmision-distribucion-y-redes-inteligentes--planificacion-de-expansion-y-restricciones,B18,13,Planificación de expansión y restricciones,preliminary,curriculum/B18/C13.md,B18-C12,B19-C01
+B19-C01,edificios-vivienda-y-eficiencia-energetica--balance-energetico-de-una-vivienda,B19,1,Balance energético de una vivienda,preliminary,curriculum/B19/C01.md,B18-C13,B19-C02
+B19-C02,edificios-vivienda-y-eficiencia-energetica--envolvente-termica-y-puentes-termicos,B19,2,Envolvente térmica y puentes térmicos,preliminary,curriculum/B19/C02.md,B19-C01,B19-C03
+B19-C03,edificios-vivienda-y-eficiencia-energetica--aislamiento-ventanas-y-materiales,B19,3,"Aislamiento, ventanas y materiales",preliminary,curriculum/B19/C03.md,B19-C02,B19-C04
+B19-C04,edificios-vivienda-y-eficiencia-energetica--orientacion-iluminacion-y-diseno-pasivo,B19,4,"Orientación, iluminación y diseño pasivo",preliminary,curriculum/B19/C04.md,B19-C03,B19-C05
+B19-C05,edificios-vivienda-y-eficiencia-energetica--ventilacion-y-calidad-del-aire-interior,B19,5,Ventilación y calidad del aire interior,preliminary,curriculum/B19/C05.md,B19-C04,B19-C06
+B19-C06,edificios-vivienda-y-eficiencia-energetica--bombas-de-calor-y-climatizacion,B19,6,Bombas de calor y climatización,preliminary,curriculum/B19/C06.md,B19-C05,B19-C07
+B19-C07,edificios-vivienda-y-eficiencia-energetica--agua-caliente-sanitaria,B19,7,Agua caliente sanitaria,preliminary,curriculum/B19/C07.md,B19-C06,B19-C08
+B19-C08,edificios-vivienda-y-eficiencia-energetica--medicion-y-auditoria-de-consumo,B19,8,Medición y auditoría de consumo,preliminary,curriculum/B19/C08.md,B19-C07,B19-C09
+B19-C09,edificios-vivienda-y-eficiencia-energetica--equipos-eficientes-y-mantenimiento,B19,9,Equipos eficientes y mantenimiento,preliminary,curriculum/B19/C09.md,B19-C08,B19-C10
+B19-C10,edificios-vivienda-y-eficiencia-energetica--pobreza-energetica-y-rehabilitacion,B19,10,Pobreza energética y rehabilitación,preliminary,curriculum/B19/C10.md,B19-C09,B19-C11
+B19-C11,edificios-vivienda-y-eficiencia-energetica--modelado-energetico-de-edificios,B19,11,Modelado energético de edificios,preliminary,curriculum/B19/C11.md,B19-C10,B19-C12
+B19-C12,edificios-vivienda-y-eficiencia-energetica--evaluacion-economica-de-mejoras,B19,12,Evaluación económica de mejoras,preliminary,curriculum/B19/C12.md,B19-C11,B19-C13
+B19-C13,edificios-vivienda-y-eficiencia-energetica--diseno-conceptual-de-vivienda-de-bajo-consumo,B19,13,Diseño conceptual de vivienda de bajo consumo,preliminary,curriculum/B19/C13.md,B19-C12,B20-C01
+B20-C01,eficiencia-industrial-calor-y-gestion-energetica--perfil-de-demanda-de-una-instalacion,B20,1,Perfil de demanda de una instalación,preliminary,curriculum/B20/C01.md,B19-C13,B20-C02
+B20-C02,eficiencia-industrial-calor-y-gestion-energetica--motores-bombas-y-ventiladores,B20,2,"Motores, bombas y ventiladores",preliminary,curriculum/B20/C02.md,B20-C01,B20-C03
+B20-C03,eficiencia-industrial-calor-y-gestion-energetica--aire-comprimido-y-perdidas,B20,3,Aire comprimido y pérdidas,preliminary,curriculum/B20/C03.md,B20-C02,B20-C04
+B20-C04,eficiencia-industrial-calor-y-gestion-energetica--procesos-termicos-e-intercambio-de-calor,B20,4,Procesos térmicos e intercambio de calor,preliminary,curriculum/B20/C04.md,B20-C03,B20-C05
+B20-C05,eficiencia-industrial-calor-y-gestion-energetica--recuperacion-de-calor-residual,B20,5,Recuperación de calor residual,preliminary,curriculum/B20/C05.md,B20-C04,B20-C06
+B20-C06,eficiencia-industrial-calor-y-gestion-energetica--cogeneracion-y-electrificacion-de-procesos,B20,6,Cogeneración y electrificación de procesos,preliminary,curriculum/B20/C06.md,B20-C05,B20-C07
+B20-C07,eficiencia-industrial-calor-y-gestion-energetica--medicion-y-verificacion-de-ahorros,B20,7,Medición y verificación de ahorros,preliminary,curriculum/B20/C07.md,B20-C06,B20-C08
+B20-C08,eficiencia-industrial-calor-y-gestion-energetica--sistemas-de-gestion-de-energia,B20,8,Sistemas de gestión de energía,preliminary,curriculum/B20/C08.md,B20-C07,B20-C09
+B20-C09,eficiencia-industrial-calor-y-gestion-energetica--indicadores-y-lineas-base,B20,9,Indicadores y líneas base,preliminary,curriculum/B20/C09.md,B20-C08,B20-C10
+B20-C10,eficiencia-industrial-calor-y-gestion-energetica--optimizacion-de-turnos-y-demanda,B20,10,Optimización de turnos y demanda,preliminary,curriculum/B20/C10.md,B20-C09,B20-C11
+B20-C11,eficiencia-industrial-calor-y-gestion-energetica--auditoria-energetica-y-plan-de-mejoras,B20,11,Auditoría energética y plan de mejoras,preliminary,curriculum/B20/C11.md,B20-C10,B20-C12
+B20-C12,eficiencia-industrial-calor-y-gestion-energetica--caso-comparativo-mineria-forestal-e-industria-maritima,B20,12,"Caso comparativo minería, forestal e industria marítima",preliminary,curriculum/B20/C12.md,B20-C11,B21-C01
+B21-C01,movilidad-transporte-y-logistica-energetica--demanda-energetica-de-transporte,B21,1,Demanda energética de transporte,preliminary,curriculum/B21/C01.md,B20-C12,B21-C02
+B21-C02,movilidad-transporte-y-logistica-energetica--motores-y-eficiencias-comparadas,B21,2,Motores y eficiencias comparadas,preliminary,curriculum/B21/C02.md,B21-C01,B21-C03
+B21-C03,movilidad-transporte-y-logistica-energetica--vehiculos-electricos-e-hibridos,B21,3,Vehículos eléctricos e híbridos,preliminary,curriculum/B21/C03.md,B21-C02,B21-C04
+B21-C04,movilidad-transporte-y-logistica-energetica--infraestructura-de-recarga-y-planificacion,B21,4,Infraestructura de recarga y planificación,preliminary,curriculum/B21/C04.md,B21-C03,B21-C05
+B21-C05,movilidad-transporte-y-logistica-energetica--baterias-y-vida-util-en-movilidad,B21,5,Baterías y vida útil en movilidad,preliminary,curriculum/B21/C05.md,B21-C04,B21-C06
+B21-C06,movilidad-transporte-y-logistica-energetica--transporte-publico-y-electrificacion,B21,6,Transporte público y electrificación,preliminary,curriculum/B21/C06.md,B21-C05,B21-C07
+B21-C07,movilidad-transporte-y-logistica-energetica--logistica-de-mercancias-y-optimizacion,B21,7,Logística de mercancías y optimización,preliminary,curriculum/B21/C07.md,B21-C06,B21-C08
+B21-C08,movilidad-transporte-y-logistica-energetica--ferroviario-maritimo-y-aviacion-opciones-y-limites,B21,8,"Ferroviario, marítimo y aviación: opciones y límites",preliminary,curriculum/B21/C08.md,B21-C07,B21-C09
+B21-C09,movilidad-transporte-y-logistica-energetica--combustibles-alternativos-y-ciclo-de-vida,B21,9,Combustibles alternativos y ciclo de vida,preliminary,curriculum/B21/C09.md,B21-C08,B21-C10
+B21-C10,movilidad-transporte-y-logistica-energetica--gestion-inteligente-de-carga,B21,10,Gestión inteligente de carga,preliminary,curriculum/B21/C10.md,B21-C09,B21-C11
+B21-C11,movilidad-transporte-y-logistica-energetica--costos-totales-de-propiedad,B21,11,Costos totales de propiedad,preliminary,curriculum/B21/C11.md,B21-C10,B21-C12
+B21-C12,movilidad-transporte-y-logistica-energetica--plan-de-transicion-de-flota,B21,12,Plan de transición de flota,preliminary,curriculum/B21/C12.md,B21-C11,B22-C01
+B22-C01,mercados-regulacion-electrica-y-tarifas-en-chile--cadena-institucional-energetica-chilena,B22,1,Cadena institucional energética chilena,preliminary,curriculum/B22/C01.md,B21-C12,B22-C02
+B22-C02,mercados-regulacion-electrica-y-tarifas-en-chile--estructura-de-mercados-electricos,B22,2,Estructura de mercados eléctricos,preliminary,curriculum/B22/C02.md,B22-C01,B22-C03
+B22-C03,mercados-regulacion-electrica-y-tarifas-en-chile--contratos-clientes-y-precios-conceptos,B22,3,"Contratos, clientes y precios: conceptos",preliminary,curriculum/B22/C03.md,B22-C02,B22-C04
+B22-C04,mercados-regulacion-electrica-y-tarifas-en-chile--tarifas-y-lectura-critica-de-boletas,B22,4,Tarifas y lectura crítica de boletas,preliminary,curriculum/B22/C04.md,B22-C03,B22-C05
+B22-C05,mercados-regulacion-electrica-y-tarifas-en-chile--costos-marginales-a-nivel-conceptual,B22,5,Costos marginales a nivel conceptual,preliminary,curriculum/B22/C05.md,B22-C04,B22-C06
+B22-C06,mercados-regulacion-electrica-y-tarifas-en-chile--mercados-de-capacidad-y-servicios-verificacion-vigente,B22,6,Mercados de capacidad y servicios: verificación vigente,preliminary,curriculum/B22/C06.md,B22-C05,B22-C07
+B22-C07,mercados-regulacion-electrica-y-tarifas-en-chile--licitaciones-y-contratos-de-suministro,B22,7,Licitaciones y contratos de suministro,preliminary,curriculum/B22/C07.md,B22-C06,B22-C08
+B22-C08,mercados-regulacion-electrica-y-tarifas-en-chile--generacion-distribuida-y-normativa-aplicable,B22,8,Generación distribuida y normativa aplicable,preliminary,curriculum/B22/C08.md,B22-C07,B22-C09
+B22-C09,mercados-regulacion-electrica-y-tarifas-en-chile--transmision-distribucion-y-remuneracion,B22,9,"Transmisión, distribución y remuneración",preliminary,curriculum/B22/C09.md,B22-C08,B22-C10
+B22-C10,mercados-regulacion-electrica-y-tarifas-en-chile--acceso-y-equidad-energetica,B22,10,Acceso y equidad energética,preliminary,curriculum/B22/C10.md,B22-C09,B22-C11
+B22-C11,mercados-regulacion-electrica-y-tarifas-en-chile--regulacion-y-fiscalizacion-por-organismos-competentes,B22,11,Regulación y fiscalización por organismos competentes,preliminary,curriculum/B22/C11.md,B22-C10,B22-C12
+B22-C12,mercados-regulacion-electrica-y-tarifas-en-chile--metodo-de-consulta-de-normas-oficiales,B22,12,Método de consulta de normas oficiales,preliminary,curriculum/B22/C12.md,B22-C11,B22-C13
+B22-C13,mercados-regulacion-electrica-y-tarifas-en-chile--caso-de-evaluacion-regulatoria-con-fecha,B22,13,Caso de evaluación regulatoria con fecha,preliminary,curriculum/B22/C13.md,B22-C12,B23-C01
+B23-C01,economia-finanzas-y-desarrollo-de-proyectos-energeticos--estructuras-de-costos-de-tecnologias,B23,1,Estructuras de costos de tecnologías,preliminary,curriculum/B23/C01.md,B22-C13,B23-C02
+B23-C02,economia-finanzas-y-desarrollo-de-proyectos-energeticos--capex-opex-y-costos-de-ciclo-de-vida,B23,2,"CAPEX, OPEX y costos de ciclo de vida",preliminary,curriculum/B23/C02.md,B23-C01,B23-C03
+B23-C03,economia-finanzas-y-desarrollo-de-proyectos-energeticos--valor-del-dinero-en-el-tiempo,B23,3,Valor del dinero en el tiempo,preliminary,curriculum/B23/C03.md,B23-C02,B23-C04
+B23-C04,economia-finanzas-y-desarrollo-de-proyectos-energeticos--van-tir-y-sensibilidad,B23,4,"VAN, TIR y sensibilidad",preliminary,curriculum/B23/C04.md,B23-C03,B23-C05
+B23-C05,economia-finanzas-y-desarrollo-de-proyectos-energeticos--lcoe-y-limitaciones-comparativas,B23,5,LCOE y limitaciones comparativas,preliminary,curriculum/B23/C05.md,B23-C04,B23-C06
+B23-C06,economia-finanzas-y-desarrollo-de-proyectos-energeticos--riesgo-de-mercado-y-contratos,B23,6,Riesgo de mercado y contratos,preliminary,curriculum/B23/C06.md,B23-C05,B23-C07
+B23-C07,economia-finanzas-y-desarrollo-de-proyectos-energeticos--financiamiento-y-evaluacion-bancaria,B23,7,Financiamiento y evaluación bancaria,preliminary,curriculum/B23/C07.md,B23-C06,B23-C08
+B23-C08,economia-finanzas-y-desarrollo-de-proyectos-energeticos--evaluacion-de-alternativas-con-multiples-criterios,B23,8,Evaluación de alternativas con múltiples criterios,preliminary,curriculum/B23/C08.md,B23-C07,B23-C09
+B23-C09,economia-finanzas-y-desarrollo-de-proyectos-energeticos--gestion-de-permisos-y-etapas,B23,9,Gestión de permisos y etapas,preliminary,curriculum/B23/C09.md,B23-C08,B23-C10
+B23-C10,economia-finanzas-y-desarrollo-de-proyectos-energeticos--ingenieria-adquisiciones-y-construccion-vision-general,B23,10,"Ingeniería, adquisiciones y construcción: visión general",preliminary,curriculum/B23/C10.md,B23-C09,B23-C11
+B23-C11,economia-finanzas-y-desarrollo-de-proyectos-energeticos--puesta-en-servicio-y-aceptacion-por-responsables,B23,11,Puesta en servicio y aceptación por responsables,preliminary,curriculum/B23/C11.md,B23-C10,B23-C12
+B23-C12,economia-finanzas-y-desarrollo-de-proyectos-energeticos--emprendimientos-y-servicios-energeticos,B23,12,Emprendimientos y servicios energéticos,preliminary,curriculum/B23/C12.md,B23-C11,B23-C13
+B23-C13,economia-finanzas-y-desarrollo-de-proyectos-energeticos--evaluacion-social-y-territorial,B23,13,Evaluación social y territorial,preliminary,curriculum/B23/C13.md,B23-C12,B24-C01
+B24-C01,medio-ambiente-clima-y-transicion-justa--impactos-ambientales-de-tecnologias-energeticas,B24,1,Impactos ambientales de tecnologías energéticas,preliminary,curriculum/B24/C01.md,B23-C13,B24-C02
+B24-C02,medio-ambiente-clima-y-transicion-justa--inventario-de-emisiones-y-alcances,B24,2,Inventario de emisiones y alcances,preliminary,curriculum/B24/C02.md,B24-C01,B24-C03
+B24-C03,medio-ambiente-clima-y-transicion-justa--analisis-de-ciclo-de-vida,B24,3,Análisis de ciclo de vida,preliminary,curriculum/B24/C03.md,B24-C02,B24-C04
+B24-C04,medio-ambiente-clima-y-transicion-justa--agua-y-energia,B24,4,Agua y energía,preliminary,curriculum/B24/C04.md,B24-C03,B24-C05
+B24-C05,medio-ambiente-clima-y-transicion-justa--biodiversidad-y-uso-de-suelo,B24,5,Biodiversidad y uso de suelo,preliminary,curriculum/B24/C05.md,B24-C04,B24-C06
+B24-C06,medio-ambiente-clima-y-transicion-justa--gestion-de-residuos-y-fin-de-vida,B24,6,Gestión de residuos y fin de vida,preliminary,curriculum/B24/C06.md,B24-C05,B24-C07
+B24-C07,medio-ambiente-clima-y-transicion-justa--minerales-criticos-y-cadena-de-suministro,B24,7,Minerales críticos y cadena de suministro,preliminary,curriculum/B24/C07.md,B24-C06,B24-C08
+B24-C08,medio-ambiente-clima-y-transicion-justa--evaluacion-ambiental-y-medidas,B24,8,Evaluación ambiental y medidas,preliminary,curriculum/B24/C08.md,B24-C07,B24-C09
+B24-C09,medio-ambiente-clima-y-transicion-justa--adaptacion-climatica-del-sistema-energetico,B24,9,Adaptación climática del sistema energético,preliminary,curriculum/B24/C09.md,B24-C08,B24-C10
+B24-C10,medio-ambiente-clima-y-transicion-justa--justicia-energetica-y-transicion-laboral,B24,10,Justicia energética y transición laboral,preliminary,curriculum/B24/C10.md,B24-C09,B24-C11
+B24-C11,medio-ambiente-clima-y-transicion-justa--participacion-de-comunidades-y-pueblos-originarios,B24,11,Participación de comunidades y pueblos originarios,preliminary,curriculum/B24/C11.md,B24-C10,B24-C12
+B24-C12,medio-ambiente-clima-y-transicion-justa--escenarios-de-descarbonizacion,B24,12,Escenarios de descarbonización,preliminary,curriculum/B24/C12.md,B24-C11,B24-C13
+B24-C13,medio-ambiente-clima-y-transicion-justa--monitoreo-y-verificacion-de-compromisos,B24,13,Monitoreo y verificación de compromisos,preliminary,curriculum/B24/C13.md,B24-C12,B25-C01
+B25-C01,seguridad-mantenimiento-y-salud-ocupacional--identificacion-de-riesgos-y-jerarquia-de-controles,B25,1,Identificación de riesgos y jerarquía de controles,preliminary,curriculum/B25/C01.md,B24-C13,B25-C02
+B25-C02,seguridad-mantenimiento-y-salud-ocupacional--seguridad-electrica-y-limites-de-intervencion,B25,2,Seguridad eléctrica y límites de intervención,preliminary,curriculum/B25/C02.md,B25-C01,B25-C03
+B25-C03,seguridad-mantenimiento-y-salud-ocupacional--energias-peligrosas-y-aislamiento-autorizado,B25,3,Energías peligrosas y aislamiento autorizado,preliminary,curriculum/B25/C03.md,B25-C02,B25-C04
+B25-C04,seguridad-mantenimiento-y-salud-ocupacional--trabajo-en-altura-y-espacios-restringidos,B25,4,Trabajo en altura y espacios restringidos,preliminary,curriculum/B25/C04.md,B25-C03,B25-C05
+B25-C05,seguridad-mantenimiento-y-salud-ocupacional--riesgos-termicos-quimicos-y-mecanicos,B25,5,"Riesgos térmicos, químicos y mecánicos",preliminary,curriculum/B25/C05.md,B25-C04,B25-C06
+B25-C06,seguridad-mantenimiento-y-salud-ocupacional--proteccion-contra-incendios-y-gestion-institucional,B25,6,Protección contra incendios y gestión institucional,preliminary,curriculum/B25/C06.md,B25-C05,B25-C07
+B25-C07,seguridad-mantenimiento-y-salud-ocupacional--inspecciones-y-mantenimiento-preventivo,B25,7,Inspecciones y mantenimiento preventivo,preliminary,curriculum/B25/C07.md,B25-C06,B25-C08
+B25-C08,seguridad-mantenimiento-y-salud-ocupacional--analisis-de-confiabilidad-y-criticidad,B25,8,Análisis de confiabilidad y criticidad,preliminary,curriculum/B25/C08.md,B25-C07,B25-C09
+B25-C09,seguridad-mantenimiento-y-salud-ocupacional--mantenimiento-predictivo-y-sensores,B25,9,Mantenimiento predictivo y sensores,preliminary,curriculum/B25/C09.md,B25-C08,B25-C10
+B25-C10,seguridad-mantenimiento-y-salud-ocupacional--gestion-de-competencias-y-contratistas,B25,10,Gestión de competencias y contratistas,preliminary,curriculum/B25/C10.md,B25-C09,B25-C11
+B25-C11,seguridad-mantenimiento-y-salud-ocupacional--preparacion-de-emergencias-segun-plan-aprobado,B25,11,Preparación de emergencias según plan aprobado,preliminary,curriculum/B25/C11.md,B25-C10,B25-C12
+B25-C12,seguridad-mantenimiento-y-salud-ocupacional--investigacion-de-incidentes-y-aprendizaje,B25,12,Investigación de incidentes y aprendizaje,preliminary,curriculum/B25/C12.md,B25-C11,B26-C01
+B26-C01,instrumentacion-automatizacion-y-operacion-digital--sensores-de-tension-corriente-temperatura-y-flujo,B26,1,"Sensores de tensión, corriente, temperatura y flujo",preliminary,curriculum/B26/C01.md,B25-C12,B26-C02
+B26-C02,instrumentacion-automatizacion-y-operacion-digital--metrologia-y-calibracion,B26,2,Metrología y calibración,preliminary,curriculum/B26/C02.md,B26-C01,B26-C03
+B26-C03,instrumentacion-automatizacion-y-operacion-digital--sistemas-de-adquisicion-de-datos,B26,3,Sistemas de adquisición de datos,preliminary,curriculum/B26/C03.md,B26-C02,B26-C04
+B26-C04,instrumentacion-automatizacion-y-operacion-digital--plc-y-scada-arquitectura,B26,4,PLC y SCADA: arquitectura,preliminary,curriculum/B26/C04.md,B26-C03,B26-C05
+B26-C05,instrumentacion-automatizacion-y-operacion-digital--historiadores-y-telemetria,B26,5,Historiadores y telemetría,preliminary,curriculum/B26/C05.md,B26-C04,B26-C06
+B26-C06,instrumentacion-automatizacion-y-operacion-digital--control-supervisado-y-alarmas,B26,6,Control supervisado y alarmas,preliminary,curriculum/B26/C06.md,B26-C05,B26-C07
+B26-C07,instrumentacion-automatizacion-y-operacion-digital--automatizacion-de-edificios,B26,7,Automatización de edificios,preliminary,curriculum/B26/C07.md,B26-C06,B26-C08
+B26-C08,instrumentacion-automatizacion-y-operacion-digital--sistemas-de-gestion-de-energia-y-recursos-distribuidos,B26,8,Sistemas de gestión de energía y recursos distribuidos,preliminary,curriculum/B26/C08.md,B26-C07,B26-C09
+B26-C09,instrumentacion-automatizacion-y-operacion-digital--telecontrol-y-operacion-remota,B26,9,Telecontrol y operación remota,preliminary,curriculum/B26/C09.md,B26-C08,B26-C10
+B26-C10,instrumentacion-automatizacion-y-operacion-digital--gestion-de-datos-de-activos,B26,10,Gestión de datos de activos,preliminary,curriculum/B26/C10.md,B26-C09,B26-C11
+B26-C11,instrumentacion-automatizacion-y-operacion-digital--ciberseguridad-industrial-ot-it,B26,11,Ciberseguridad industrial OT/IT,preliminary,curriculum/B26/C11.md,B26-C10,B26-C12
+B26-C12,instrumentacion-automatizacion-y-operacion-digital--arquitecturas-resilientes-y-continuidad,B26,12,Arquitecturas resilientes y continuidad,preliminary,curriculum/B26/C12.md,B26-C11,B27-C01
+B27-C01,programacion-modelacion-y-computacion-energetica--python-y-entornos-reproducibles-con-uv,B27,1,Python y entornos reproducibles con uv,preliminary,curriculum/B27/C01.md,B26-C12,B27-C02
+B27-C02,programacion-modelacion-y-computacion-energetica--tablas-y-series-temporales-energeticas,B27,2,Tablas y series temporales energéticas,preliminary,curriculum/B27/C02.md,B27-C01,B27-C03
+B27-C03,programacion-modelacion-y-computacion-energetica--control-de-calidad-de-mediciones,B27,3,Control de calidad de mediciones,preliminary,curriculum/B27/C03.md,B27-C02,B27-C04
+B27-C04,programacion-modelacion-y-computacion-energetica--numpy-y-balances-numericos,B27,4,NumPy y balances numéricos,preliminary,curriculum/B27/C04.md,B27-C03,B27-C05
+B27-C05,programacion-modelacion-y-computacion-energetica--pandas-y-analisis-de-consumo,B27,5,Pandas y análisis de consumo,preliminary,curriculum/B27/C05.md,B27-C04,B27-C06
+B27-C06,programacion-modelacion-y-computacion-energetica--modelacion-de-demanda-con-clima,B27,6,Modelación de demanda con clima,preliminary,curriculum/B27/C06.md,B27-C05,B27-C07
+B27-C07,programacion-modelacion-y-computacion-energetica--simulacion-de-generacion-renovable,B27,7,Simulación de generación renovable,preliminary,curriculum/B27/C07.md,B27-C06,B27-C08
+B27-C08,programacion-modelacion-y-computacion-energetica--optimizacion-lineal-y-entera-de-despacho,B27,8,Optimización lineal y entera de despacho,preliminary,curriculum/B27/C08.md,B27-C07,B27-C09
+B27-C09,programacion-modelacion-y-computacion-energetica--analisis-de-redes-y-flujos-de-potencia,B27,9,Análisis de redes y flujos de potencia,preliminary,curriculum/B27/C09.md,B27-C08,B27-C10
+B27-C10,programacion-modelacion-y-computacion-energetica--sig-de-recursos-y-restricciones,B27,10,SIG de recursos y restricciones,preliminary,curriculum/B27/C10.md,B27-C09,B27-C11
+B27-C11,programacion-modelacion-y-computacion-energetica--visualizacion-y-tableros,B27,11,Visualización y tableros,preliminary,curriculum/B27/C11.md,B27-C10,B27-C12
+B27-C12,programacion-modelacion-y-computacion-energetica--pruebas-de-software-cientifico,B27,12,Pruebas de software científico,preliminary,curriculum/B27/C12.md,B27-C11,B27-C13
+B27-C13,programacion-modelacion-y-computacion-energetica--publicacion-reproducible-y-metadatos,B27,13,Publicación reproducible y metadatos,preliminary,curriculum/B27/C13.md,B27-C12,B28-C01
+B28-C01,ia-robotica-y-sistemas-energeticos-inteligentes--pronostico-de-demanda-y-generacion-renovable,B28,1,Pronóstico de demanda y generación renovable,preliminary,curriculum/B28/C01.md,B27-C13,B28-C02
+B28-C02,ia-robotica-y-sistemas-energeticos-inteligentes--prediccion-de-precios-y-limites-de-modelos,B28,2,Predicción de precios y límites de modelos,preliminary,curriculum/B28/C02.md,B28-C01,B28-C03
+B28-C03,ia-robotica-y-sistemas-energeticos-inteligentes--deteccion-de-anomalias-de-medicion,B28,3,Detección de anomalías de medición,preliminary,curriculum/B28/C03.md,B28-C02,B28-C04
+B28-C04,ia-robotica-y-sistemas-energeticos-inteligentes--mantenimiento-predictivo-de-activos,B28,4,Mantenimiento predictivo de activos,preliminary,curriculum/B28/C04.md,B28-C03,B28-C05
+B28-C05,ia-robotica-y-sistemas-energeticos-inteligentes--vision-computacional-para-inspeccion-autorizada,B28,5,Visión computacional para inspección autorizada,preliminary,curriculum/B28/C05.md,B28-C04,B28-C06
+B28-C06,ia-robotica-y-sistemas-energeticos-inteligentes--optimizacion-de-almacenamiento-y-flexibilidad,B28,6,Optimización de almacenamiento y flexibilidad,preliminary,curriculum/B28/C06.md,B28-C05,B28-C07
+B28-C07,ia-robotica-y-sistemas-energeticos-inteligentes--control-inteligente-en-simulacion,B28,7,Control inteligente en simulación,preliminary,curriculum/B28/C07.md,B28-C06,B28-C08
+B28-C08,ia-robotica-y-sistemas-energeticos-inteligentes--robotica-para-inspeccion-industrial,B28,8,Robótica para inspección industrial,preliminary,curriculum/B28/C08.md,B28-C07,B28-C09
+B28-C09,ia-robotica-y-sistemas-energeticos-inteligentes--gemelos-digitales-de-plantas-edificios-y-redes,B28,9,"Gemelos digitales de plantas, edificios y redes",preliminary,curriculum/B28/C09.md,B28-C08,B28-C10
+B28-C10,ia-robotica-y-sistemas-energeticos-inteligentes--aprendizaje-con-series-temporales,B28,10,Aprendizaje con series temporales,preliminary,curriculum/B28/C10.md,B28-C09,B28-C11
+B28-C11,ia-robotica-y-sistemas-energeticos-inteligentes--evaluacion-de-sesgos-y-deriva,B28,11,Evaluación de sesgos y deriva,preliminary,curriculum/B28/C11.md,B28-C10,B28-C12
+B28-C12,ia-robotica-y-sistemas-energeticos-inteligentes--ia-responsable-supervision-humana-y-ciberseguridad,B28,12,"IA responsable, supervisión humana y ciberseguridad",preliminary,curriculum/B28/C12.md,B28-C11,B28-C13
+B28-C13,ia-robotica-y-sistemas-energeticos-inteligentes--validacion-y-pruebas-antes-del-despliegue,B28,13,Validación y pruebas antes del despliegue,preliminary,curriculum/B28/C13.md,B28-C12,B29-C01
+B29-C01,politica-energetica-integracion-regional-y-resiliencia--seguridad-de-suministro-y-diversificacion,B29,1,Seguridad de suministro y diversificación,preliminary,curriculum/B29/C01.md,B28-C13,B29-C02
+B29-C02,politica-energetica-integracion-regional-y-resiliencia--planificacion-energetica-de-largo-plazo,B29,2,Planificación energética de largo plazo,preliminary,curriculum/B29/C02.md,B29-C01,B29-C03
+B29-C03,politica-energetica-integracion-regional-y-resiliencia--interconexiones-regionales-y-cooperacion,B29,3,Interconexiones regionales y cooperación,preliminary,curriculum/B29/C03.md,B29-C02,B29-C04
+B29-C04,politica-energetica-integracion-regional-y-resiliencia--dependencia-de-importaciones-y-cadenas-de-materiales,B29,4,Dependencia de importaciones y cadenas de materiales,preliminary,curriculum/B29/C04.md,B29-C03,B29-C05
+B29-C05,politica-energetica-integracion-regional-y-resiliencia--escenarios-y-hoja-de-ruta,B29,5,Escenarios y hoja de ruta,preliminary,curriculum/B29/C05.md,B29-C04,B29-C06
+B29-C06,politica-energetica-integracion-regional-y-resiliencia--resiliencia-ante-amenazas-climaticas,B29,6,Resiliencia ante amenazas climáticas,preliminary,curriculum/B29/C06.md,B29-C05,B29-C07
+B29-C07,politica-energetica-integracion-regional-y-resiliencia--microredes-y-continuidad-de-servicios-esenciales,B29,7,Microredes y continuidad de servicios esenciales,preliminary,curriculum/B29/C07.md,B29-C06,B29-C08
+B29-C08,politica-energetica-integracion-regional-y-resiliencia--electrificacion-territorial-y-soluciones-aisladas,B29,8,Electrificación territorial y soluciones aisladas,preliminary,curriculum/B29/C08.md,B29-C07,B29-C09
+B29-C09,politica-energetica-integracion-regional-y-resiliencia--gobernanza-de-datos-e-infraestructura,B29,9,Gobernanza de datos e infraestructura,preliminary,curriculum/B29/C09.md,B29-C08,B29-C10
+B29-C10,politica-energetica-integracion-regional-y-resiliencia--participacion-ciudadana-y-evaluacion-de-politicas,B29,10,Participación ciudadana y evaluación de políticas,preliminary,curriculum/B29/C10.md,B29-C09,B29-C11
+B29-C11,politica-energetica-integracion-regional-y-resiliencia--comparacion-internacional-con-contexto-local,B29,11,Comparación internacional con contexto local,preliminary,curriculum/B29/C11.md,B29-C10,B30-C01
+B30-C01,investigacion-y-proyectos-integradores-energeticos--preguntas-de-investigacion-y-revision-de-literatura,B30,1,Preguntas de investigación y revisión de literatura,preliminary,curriculum/B30/C01.md,B29-C11,B30-C02
+B30-C02,investigacion-y-proyectos-integradores-energeticos--diseno-experimental-y-medicion,B30,2,Diseño experimental y medición,preliminary,curriculum/B30/C02.md,B30-C01,B30-C03
+B30-C03,investigacion-y-proyectos-integradores-energeticos--etica-permisos-y-datos-fair,B30,3,"Ética, permisos y datos FAIR",preliminary,curriculum/B30/C03.md,B30-C02,B30-C04
+B30-C04,investigacion-y-proyectos-integradores-energeticos--inferencia-y-comunicacion-de-incertidumbre,B30,4,Inferencia y comunicación de incertidumbre,preliminary,curriculum/B30/C04.md,B30-C03,B30-C05
+B30-C05,investigacion-y-proyectos-integradores-energeticos--proyecto-de-diagnostico-energetico-domestico-sin-intervenir-equipos,B30,5,Proyecto de diagnóstico energético doméstico sin intervenir equipos,preliminary,curriculum/B30/C05.md,B30-C04,B30-C06
+B30-C06,investigacion-y-proyectos-integradores-energeticos--proyecto-de-modelado-fotovoltaico,B30,6,Proyecto de modelado fotovoltaico,preliminary,curriculum/B30/C06.md,B30-C05,B30-C07
+B30-C07,investigacion-y-proyectos-integradores-energeticos--proyecto-de-simulacion-de-almacenamiento,B30,7,Proyecto de simulación de almacenamiento,preliminary,curriculum/B30/C07.md,B30-C06,B30-C08
+B30-C08,investigacion-y-proyectos-integradores-energeticos--proyecto-de-balance-termico-industrial,B30,8,Proyecto de balance térmico industrial,preliminary,curriculum/B30/C08.md,B30-C07,B30-C09
+B30-C09,investigacion-y-proyectos-integradores-energeticos--proyecto-de-despacho-con-generacion-variable,B30,9,Proyecto de despacho con generación variable,preliminary,curriculum/B30/C09.md,B30-C08,B30-C10
+B30-C10,investigacion-y-proyectos-integradores-energeticos--proyecto-de-evaluacion-de-microrred,B30,10,Proyecto de evaluación de microrred,preliminary,curriculum/B30/C10.md,B30-C09,B30-C11
+B30-C11,investigacion-y-proyectos-integradores-energeticos--proyecto-de-analisis-de-transicion-energetica-territorial,B30,11,Proyecto de análisis de transición energética territorial,preliminary,curriculum/B30/C11.md,B30-C10,B30-C12
+B30-C12,investigacion-y-proyectos-integradores-energeticos--capstone-de-diseno-conceptual-integral,B30,12,Capstone de diseño conceptual integral,preliminary,curriculum/B30/C12.md,B30-C11,

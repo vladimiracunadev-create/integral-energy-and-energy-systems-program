@@ -1,0 +1,13 @@
+﻿term,simple,formal
+Energía,Capacidad que se manifiesta en cambios y trabajo.,Magnitud física que se conserva en sistemas aislados y puede transferirse mediante mecanismos como trabajo y calor.
+Potencia,Rapidez con que se transforma o utiliza energía.,Tasa temporal de transferencia o transformación de energía; su unidad SI es el watt.
+Eficiencia energética,Obtener un servicio usando menos energía para el mismo resultado.,"Relación entre salida útil y entrada de energía, definida para un sistema y condiciones de comparación."
+Exergía,Parte de la energía capaz de producir trabajo útil respecto al entorno.,Máximo trabajo útil teórico al llevar un sistema al equilibrio con un ambiente de referencia.
+Fotovoltaica,Transformar luz directamente en electricidad.,Conversión de radiación electromagnética en energía eléctrica mediante dispositivos semiconductores.
+Factor de planta,Cuánto produjo una instalación respecto de su máximo teórico durante un periodo.,Cociente entre energía efectivamente producida y la que resultaría de operar a potencia nominal durante el periodo.
+Despacho eléctrico,Organizar qué unidades generan y cuánto.,Asignación de producción y otros recursos para satisfacer demanda y restricciones del sistema eléctrico.
+Almacenamiento energético,Guardar energía para usarla más adelante.,"Sistema que recibe, conserva y entrega energía mediante transformaciones y pérdidas características."
+Microred,Red eléctrica local que coordina sus recursos.,"Conjunto de cargas y recursos distribuidos dentro de límites definidos, con control coordinado y capacidades dependientes de su diseño."
+LCOE,Costo medio estimado de producir electricidad durante la vida de un proyecto.,"Cociente descontado de costos y generación de energía, dependiente de supuestos y límites de evaluación."
+Flexibilidad,"Capacidad de ajustar producción, consumo o almacenamiento.",Capacidad de un sistema eléctrico de responder a desviaciones y variabilidad dentro de restricciones operacionales.
+Transición energética,Cambio de cómo una sociedad produce y usa energía.,"Transformación tecnológica, económica, institucional y social de sistemas energéticos, incluyendo objetivos y conflictos de sostenibilidad."

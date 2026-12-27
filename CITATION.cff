@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usas este programa, cítalo con estos metadatos."
+title: "Programa Integral de Energía, Ingeniería Energética, Sistemas Eléctricos y Transición Energética"
+abstract: "Currículo abierto en español, situado en Chile: 30 bloques y 368 clases previstas sobre fuentes, conversión, generación, almacenamiento, redes, usos finales, eficiencia, mercados, regulación, seguridad y transición energética, con 11 rutas por perfil. Diseño curricular preliminar."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.1.0"
+date-released: "2026-12-27"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/vladimiracunadev-create/integral-energy-and-energy-systems-program"
+keywords:
+  - energía
+  - ingeniería energética
+  - sistemas eléctricos
+  - transición energética
+  - currículo
+  - Chile
+  - educación abierta

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Riesgo de seguridad (privado)
+    url: https://github.com/vladimiracunadev-create/integral-energy-and-energy-systems-program/security/advisories/new
+    about: Contenido o código que pueda causar daño. No lo publiques como issue.

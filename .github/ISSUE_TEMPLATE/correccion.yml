@@ -1,0 +1,22 @@
+name: Corrección
+description: Error en un título, ruta, dato o documento.
+labels: [correccion]
+body:
+  - type: input
+    id: ubicacion
+    attributes:
+      label: Archivo o ID (por ejemplo B14-C01)
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué está mal y cuál sería la corrección
+    validations:
+      required: true
+  - type: checkboxes
+    id: riesgo
+    attributes:
+      label: Riesgo
+      options:
+        - label: Riesgo de seguridad (usa mejor el aviso privado de SECURITY.md)

@@ -1,0 +1,22 @@
+name: Propuesta curricular
+description: Nueva clase, cambio de alcance o brecha de cobertura.
+labels: [curriculo]
+body:
+  - type: input
+    id: bloque
+    attributes:
+      label: Bloque o clases afectadas (IDs)
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: justificacion
+    attributes:
+      label: Justificación pedagógica y evidencia de la brecha
+    validations:
+      required: true

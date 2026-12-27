@@ -1,0 +1,28 @@
+name: Fuente
+description: Proponer una fuente oficial o científica, o avisar que una quedó desactualizada.
+labels: [fuentes]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL o DOI
+    validations:
+      required: true
+  - type: input
+    id: organismo
+    attributes:
+      label: Organismo o autoría, versión y fecha
+    validations:
+      required: true
+  - type: input
+    id: jurisdiccion
+    attributes:
+      label: Jurisdicción y alcance
+  - type: input
+    id: bloques
+    attributes:
+      label: Bloques o clases donde aplica (IDs)
+  - type: textarea
+    id: afirmacion
+    attributes:
+      label: Qué afirmación respalda y qué limitaciones tiene
