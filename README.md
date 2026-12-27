@@ -17,7 +17,7 @@ Fuentes, conversión, generación, almacenamiento, redes, usos finales, eficienc
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-0f766e?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 
-[🖥️ Visor](viewer/index.html) ·
+[🖥️ Visor](https://vladimiracunadev-create.github.io/integral-energy-and-energy-systems-program/) ·
 [🗺️ Catálogo](docs/CATALOGO.md) ·
 [🧭 Rutas](docs/RUTAS-PROFESIONALES.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
@@ -141,7 +141,7 @@ Orientaciones adaptables, no acreditaciones. Detalle y bloques por ruta en [RUTA
 
 ## 🖥️ Visor local
 
-Abre [`viewer/index.html`](viewer/index.html) en cualquier navegador: funciona sin servidor ni conexión.
+Ábrelo en línea: <https://vladimiracunadev-create.github.io/integral-energy-and-energy-systems-program/>, o abre [`viewer/index.html`](viewer/index.html) en cualquier navegador: funciona sin servidor ni conexión.
 
 ## 🧪 Verificación
 
